@@ -1,0 +1,172 @@
+/* Importa las fuentes desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --color-primario: #000000;
+    --color-secundario: #f6f6f6;
+    --color-terciario: #22D4FD;
+
+    --fuente-montserrat: 'Montserrat', sans-serif;
+    --fuente-krona: 'Krona One', sans-serif;
+}
+
+
+/* Elimina el padding y margin por defecto de todos los elementos */
+*{
+    padding:0;
+    margin:0;
+}
+
+/* Estilos generales del body */
+body {
+    background-color:var(--color-primario); /* Fondo negro */
+    color:var(--color-secundario); /* Texto blanco */
+    height: 100vh; /* Ocupa toda la altura de la ventana */
+    box-sizing: border-box;
+}
+
+
+.header {
+    padding-top: 2%;
+    padding-right: 0%;
+    padding-bottom: 0%;
+    padding-left: 15%;
+     
+
+}
+
+.header__menu{
+    display: flex;
+    gap: 80px;
+
+
+}
+
+.header__menu__link{
+
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-terciario);
+    text-decoration: none;
+
+}
+
+/* Cambia el color del texto destacado */
+.titulo-destaque {
+    color: var(--color-terciario)
+}
+
+/* Contenedor principal de la presentación */
+.Presentacion {
+    display: flex; /* Usa flexbox para el layout */
+    align-items: center; /* Centra verticalmente los elementos */
+    padding: 7.5% 15%; /* Margen superior/inferior y lateral */
+    justify-content: space-between; /* Espacia los elementos */
+    gap: 82px;
+}
+
+/* Contenedor de texto dentro de la presentación */
+.Presentacion__contenedor {
+    width: 50%; /* Ocupa la mitad del ancho */
+    display: flex;
+    flex-direction: column; /* Organiza los hijos en columna */
+}
+
+/* Título dentro del contenedor de presentación */
+.Presentacion__contenedor__titulo {
+    font-size: 2.25rem;
+    font-family: var(--fuente-krona)
+}
+
+/* Texto descriptivo dentro del contenedor de presentación */
+.Presentacion__contenedor__texto {
+    font-family: var(--fuente-krona);
+    font-size: 18px;
+}
+
+/* Contenedor de redes sociales */
+.Presentacion__redes {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column; /* Organiza los enlaces en columna */
+    align-items: center; /* Centra los enlaces horizontalmente */
+    gap: 32px; /* Espacio entre los elementos */
+}
+
+/* Subtítulo de los enlaces de redes */
+.Presentacion__enlaces__subtitulo {
+    font-family: var(--fuente-krona);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+/* Estilos para los enlaces de redes sociales */
+.Presentacion__enlaces__link {
+    width: 50%;
+    text-align: center;
+    padding: 1.5rem;
+    border-radius: 16px;
+    font-family: var(--fuente-krona);
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-decoration: none;
+    color: var(--color-secundario);
+    border: 2px solid var(--color-secundario);
+    display: flex;
+    justify-content: center;
+
+}
+
+.Presentacion__enlaces__link:hover{
+    background-color: var(--color-primario)
+}
+
+.presentacion__imagen {
+    width: 50%;
+    border-radius: 16px;
+    border: 4px solid var(--color-terciario);
+}
+
+.footer{
+    background-color: var(--color-terciario);
+    padding: 1.5rem;
+    color:var(--color-primario);
+    text-align: center;
+    font-family: var(--fuente-montserrat);
+    font-size: 1.5rem ;
+    font-weight: 400;
+}
+
+@media (max-width: 768px) {
+
+
+    .header {
+        padding: 10%; /* Reduce el padding */
+    }
+
+    .header__menu {
+       justify-content: center; /* Centra el menú */
+    }
+
+    .Presentacion {
+        flex-direction: column; /* Cambia a columna en pantallas pequeñas */
+        text-align: center; /* Centra el texto */
+    }
+
+    .Presentacion__contenedor, .presentacion__imagen {
+        width: 100%; /* Ocupa todo el ancho */
+    }
+
+    .Presentacion__redes {
+        flex-direction: row; /* Cambia a fila para los enlaces */
+        flex-wrap: wrap; /* Permite que los enlaces se envuelvan */
+        justify-content: center; /* Centra los enlaces */
+    }
+
+    .Presentacion__enlaces__link {
+        width: 45%; /* Ajusta el ancho de los enlaces */
+        margin: 0.5rem; /* Añade margen entre los enlaces */
+    }
+}
